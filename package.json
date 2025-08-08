@@ -29,7 +29,8 @@
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "publish": "npm publish --registry https://registry.npmjs.org/",
-    "release": "npm run build && bumpp"
+    "release": "npm run build && bumpp",
+    "prepare": "npm run build"
   },
   "publishConfig": {
     "access": "public"
